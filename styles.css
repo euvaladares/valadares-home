@@ -1263,3 +1263,95 @@ kbd {
   .proofs { grid-template-columns: 1fr; margin-top: 36px; }
   .prova { padding: 26px 22px; }
 }
+
+/* Os três pilares ------------------------------------------------------ */
+.pillars { list-style: none; margin: 0 0 56px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.pillar { position: relative; display: flex; flex-direction: column; background: var(--nevoa-2); border-radius: var(--r); padding: 28px; }
+.pillar__n { position: absolute; top: 28px; right: 28px; font-size: 13px; color: var(--tinta-2); }
+.pillar__ico { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; margin-bottom: 32px; }
+.pillar__ico--aurora { background: var(--aurora); }
+.pillar__ico--mint { background: var(--menta); }
+.pillar__ico--sage { background: var(--salvia-2); }
+.pillar h3 { font-size: 24px; font-weight: 500; letter-spacing: -.02em; margin: 0 0 10px; }
+.pillar p { flex: 1; margin: 0 0 24px; color: var(--tinta-2); font-size: 15px; line-height: 1.55; }
+.pillar__see { padding-top: 16px; border-top: 1px solid var(--linha); font-size: 15px; line-height: 1.45; }
+.pillar__see b { display: block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-2); margin-bottom: 4px; }
+
+/* Os 90 dias ---------------------------------------------------------- */
+.roadmap { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linha); }
+.step-row { display: grid; grid-template-columns: 200px 1fr 280px; gap: 32px; align-items: start; padding: 26px 0; border-bottom: 1px solid var(--linha); }
+.step-row__when { font-size: 15px; font-weight: 500; }
+.step-row__what h3 { font-size: 22px; font-weight: 400; letter-spacing: -.02em; margin: 0 0 6px; }
+.step-row__what p { margin: 0; color: var(--tinta-2); font-size: 15px; line-height: 1.55; max-width: 560px; }
+.step-row__get { justify-self: start; background: var(--nevoa-2); border-radius: 12px; padding: 10px 14px; font-size: 14px; line-height: 1.4; }
+.step-row--key .step-row__get { background: var(--menta); }
+.step-row--key .step-row__when::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--verde); margin-right: 8px; vertical-align: 2px; }
+
+/* Plantão 24h --------------------------------------------------------- */
+#plantao .sec-head { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+#plantao .sec-head .h2 { margin: 22px 0 14px; }
+.shift { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: stretch; }
+.chat { display: flex; flex-direction: column; gap: 10px; background: var(--verde); color: var(--branco); border-radius: 28px; padding: 24px; }
+.chat__head { display: flex; align-items: center; gap: 10px; padding-bottom: 14px; margin-bottom: 4px; border-bottom: 1px solid rgba(255, 255, 255, .1); }
+.chat__head b { display: block; font-weight: 500; font-size: 15px; }
+.chat__head small { font-size: 12px; color: var(--salvia); }
+.chat__av { width: 36px; height: 36px; border-radius: 50%; background: var(--branco); display: grid; place-items: center; }
+.chat__time { margin-left: auto; font-size: 12px; color: rgba(255, 255, 255, .6); }
+.chat__msg { max-width: 82%; margin: 0; padding: 10px 14px 8px; border-radius: 16px; font-size: 15px; line-height: 1.45; }
+.chat__msg small { display: block; text-align: right; font-size: 11px; opacity: .6; margin-top: 4px; }
+.chat__msg--in { align-self: flex-start; background: rgba(255, 255, 255, .1); border-bottom-left-radius: 4px; }
+.chat__msg--out { align-self: flex-end; background: var(--menta); color: var(--verde); border-bottom-right-radius: 4px; }
+.chat__done { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding: 8px 12px; border-radius: 999px; background: rgba(218, 234, 210, .14); color: var(--menta); font-size: 13px; }
+.chat__done svg { font-size: 15px; }
+.shift__side { display: grid; gap: 12px; align-content: start; }
+.aud { background: var(--nevoa-2); border-radius: var(--r); padding: 26px; }
+.aud--mint { background: var(--menta-2); }
+.aud__tag { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-2); }
+.aud h3 { font-size: 22px; font-weight: 500; letter-spacing: -.02em; margin: 10px 0 8px; }
+.aud p { margin: 0; color: var(--tinta-2); font-size: 15px; line-height: 1.55; }
+.shift__rules { list-style: none; margin: 0; padding: 4px 4px 0; display: grid; gap: 12px; }
+.shift__rules li { display: flex; gap: 12px; font-size: 14px; line-height: 1.5; color: var(--tinta-2); }
+.shift__rules svg { flex: none; width: 30px; height: 30px; padding: 7px; border-radius: 50%; background: var(--nevoa); color: var(--verde); }
+
+.q__legal { margin: 18px 0 0; font-size: 13px; line-height: 1.5; color: var(--tinta-2); max-width: 520px; }
+.q__legal a { color: var(--verde); text-decoration: underline; text-underline-offset: 2px; }
+
+/* Páginas legais ------------------------------------------------------ */
+.legal { max-width: 760px; margin: 0 auto; padding: 64px 0 0; }
+.legal__date { display: inline-block; font-size: 13px; color: var(--tinta-2); background: var(--nevoa); border-radius: 999px; padding: 6px 14px; }
+.legal h1 { font-size: clamp(36px, 4.2vw, 52px); font-weight: 300; letter-spacing: -.035em; line-height: 1.08; margin: 22px 0 18px; }
+.legal__lede { font-size: 18px; line-height: 1.55; color: var(--tinta-2); margin: 0 0 40px; }
+.legal h2 { font-size: 22px; font-weight: 500; letter-spacing: -.02em; margin: 40px 0 12px; scroll-margin-top: 90px; }
+.legal p, .legal li { font-size: 16px; line-height: 1.7; color: var(--tinta-2); }
+.legal p { margin: 0 0 14px; }
+.legal ul { margin: 0 0 14px; padding-left: 20px; }
+.legal li { margin-bottom: 6px; }
+.legal strong { color: var(--verde); font-weight: 500; }
+.legal a { color: var(--verde); border-bottom: 1px solid var(--salvia); }
+.legal__toc { background: var(--nevoa-2); border-radius: var(--r-s); padding: 20px 24px; margin: 0 0 8px; }
+.legal__toc p { margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.legal__toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+.legal__toc li { font-size: 15px; margin-bottom: 4px; break-inside: avoid; }
+.legal__toc a { border: 0; }
+.legal .ph { background: var(--aurora-2); color: var(--verde); border-radius: 4px; padding: 0 4px; font-weight: 500; }
+.legal-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 34px; }
+
+@media (max-width: 1100px) {
+  .step-row { grid-template-columns: 160px 1fr; }
+  .step-row__get { grid-column: 2; }
+}
+
+@media (max-width: 900px) {
+  .pillars { grid-template-columns: 1fr; margin-bottom: 40px; }
+  .pillar { padding: 26px 22px; }
+  .pillar__ico { margin-bottom: 24px; }
+  .step-row { grid-template-columns: 1fr; gap: 10px; padding: 22px 0; }
+  .step-row__get { grid-column: auto; }
+  .shift { grid-template-columns: 1fr; }
+  #plantao .sec-head { text-align: left; margin-bottom: 36px; }
+  .chat { padding: 20px 16px; border-radius: 24px; }
+  .chat__msg { max-width: 90%; }
+  .legal { padding-top: 36px; }
+  .legal__toc ol { columns: 1; }
+  .legal-nav { padding-top: 12px; }
+}

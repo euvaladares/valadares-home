@@ -191,13 +191,13 @@
     if (qSent) return;
     if (e.key === "Enter") {
       // Impede o envio implícito do formulário pelo Enter (que dispararia a captura do CRM antes da hora).
-      if (e.target.tagName === "BUTTON" && e.target !== qSubmit) return;
+      if ((e.target.tagName === "BUTTON" && e.target !== qSubmit) || e.target.tagName === "A") return;
       e.preventDefault();
       qForward();
       return;
     }
     if (e.key === "Tab") {
-      var f = [].slice.call(quiz.querySelectorAll("button:not([hidden]):not([disabled]), input:not([type=hidden]):not([hidden]):not([tabindex='-1'])")).filter(function (el) { return el.offsetParent !== null; });
+      var f = [].slice.call(quiz.querySelectorAll("a[href], button:not([hidden]):not([disabled]), input:not([type=hidden]):not([hidden]):not([tabindex='-1'])")).filter(function (el) { return el.offsetParent !== null; });
       if (!f.length) return;
       if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
       else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }

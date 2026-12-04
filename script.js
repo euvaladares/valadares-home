@@ -144,7 +144,7 @@
   var STEPS = [
     { t: "O anúncio", d: "A Ana procura há meses um tratamento para manchas. Um anúncio da sua clínica aparece no Instagram falando exatamente disso.", img: "paciente-celular-1000.webp", l: "Anúncio" },
     { t: "A página", d: "Ela clica e cai numa página só sobre esse tratamento. Deixa o WhatsApp, e o contato chega na hora no Astro, já dizendo de qual anúncio veio.", img: "mao-celular-1000.webp", l: "Página" },
-    { t: "A recepção", d: "A recepção chama a Ana, tira as dúvidas e marca a avaliação. Se ela não responde, o Astro lembra a equipe de fazer o acompanhamento.", img: "recepcao-1000.webp", l: "Recepção" },
+    { t: "A resposta", d: "A Ana chama às 23h. O Plantão 24h responde na hora, tira as dúvidas e marca a avaliação. De manhã, a recepção já tem o resumo da conversa.", img: "recepcao-1000.webp", l: "Plantão 24h" },
     { t: "A consulta", d: "A Ana vem, faz a avaliação e fecha o tratamento. Fica registrado de onde ela veio, e o Meta aprende a procurar pacientes parecidas.", img: "clinica-branca-1000.webp", l: "Consulta" },
     { t: "O retorno", d: "Meses depois, o Astro lembra a recepção de chamar a Ana para a revisão, e ela volta. No relatório do mês, você vê quantos contatos viraram consulta.", img: "paciente-sorriso-1000.webp", l: "Retorno" }
   ];

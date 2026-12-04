@@ -1,31 +1,40 @@
 # Valadares Assessoria
 
-> A Valadares Assessoria faz marketing para clínicas e consultórios particulares no Brasil. A gente traz paciente particular pela internet e prepara a recepção da clínica para nenhum contato esfriar. Todo mês a clínica vê quantos contatos viraram consulta.
+> A Valadares Assessoria faz marketing para clínicas e consultórios particulares no Brasil. A missão: a clínica aparece primeiro, responde primeiro e agenda primeiro. Com o Sistema de Domínio, a assessoria concentra anúncio, página e atendimento 24h no tratamento que a clínica escolher, até ela ser a referência na região. Depois, conquista o próximo. Todo mês a clínica vê quantos contatos viraram consulta.
 
-## Como funciona
+## Os três pilares
 
-- Anúncio: Meta (Instagram e Facebook) e Google, para quem procura o tratamento.
-- Página: uma para cada tratamento, com o WhatsApp à mão e a origem de cada contato registrada.
-- Recepção: o Astro, sistema que a assessoria implanta na recepção. Ele avisa quem chegou e lembra de quem precisa de retorno. A assessoria instala e treina a equipe.
-- Relatório mensal simples: quanto a clínica investiu, quantos contatos chegaram, quantos viraram consulta e procedimento.
+- Aparecer primeiro: quem procura o tratamento na região encontra a clínica antes das outras. Anúncio no Meta (Instagram e Facebook) e no Google e uma página só desse tratamento. A clínica vê de onde veio cada contato.
+- Responder primeiro: quem chama recebe resposta na hora, de dia, de noite ou no domingo. O Astro na recepção e o Plantão 24h no WhatsApp. A clínica vê o tempo de resposta.
+- Agendar primeiro: a conversa vira consulta marcada. Roteiro de atendimento, treinamento da equipe e relatório. A clínica vê quantos contatos viraram consulta e quanto custou cada uma.
 
-## Pacotes
+## Produtos
 
-- Raio-X da Captação (grátis): uma página sobre como a clínica aparece e atende hoje (Google e Maps, avaliações, WhatsApp, site e anúncios), com 3 ajustes que a equipe consegue fazer na mesma semana. É o primeiro passo para tudo.
-- Agenda Particular (programa de 90 dias, o principal): anúncios, página por tratamento, Astro na recepção e equipe treinada. Mês 1: de onde vem cada contato. Mês 2: quantos contatos viraram consulta. Mês 3: quanto custou cada paciente.
-- Retorno de Pacientes (para quem já tem agência): lembrete de retorno e de orçamento, convite de volta para a base antiga dentro das regras do CFM e da LGPD, e treinamento da recepção.
+- Raio-X da Captação (grátis, a porta de entrada): uma página sobre como a clínica aparece e responde hoje (Google e Maps, avaliações, WhatsApp, site e anúncios da região), com 3 ajustes para a mesma semana.
+- Sistema de Domínio (o principal, programa de 90 dias, por tratamento): anúncio no Meta e no Google, página do tratamento, Astro na recepção, Plantão 24h, roteiro, treinamento da equipe e relatório. Uma clínica por tratamento em cada região. Sem taxa de implantação. No ar em 30 dias, ou a mensalidade seguinte é por conta da assessoria. É o método das melhores agências de saúde dos EUA e do Reino Unido, agora no Brasil.
+- Plantão 24h (também para quem já tem agência): atendimento no WhatsApp 24 horas, 7 dias, no tom da recepção da clínica. Recebe, tira dúvida, marca a consulta e passa para a equipe com um resumo. Se o paciente perguntar, diz que é a assistente virtual da clínica. Não dá diagnóstico: o que é clínico vai para a equipe.
 
-O valor depende do tamanho da clínica e vem numa proposta fechada depois do Raio-X. A verba dos anúncios é à parte. A assessoria não promete número de pacientes nem faturamento.
+O valor depende do tratamento e da região e vem numa proposta fechada depois do Raio-X. A verba de anúncio e as mensagens do WhatsApp oficial são pagas pela clínica direto ao Meta e ao Google. A assessoria não promete número de pacientes.
+
+## Os primeiros 90 dias do Sistema de Domínio
+
+- Semana 1: início, acessos e o plano dos 90 dias.
+- Semanas 2 e 3: página, Astro, roteiro, treinamento da recepção e Plantão 24h.
+- Até o dia 30: anúncios no ar.
+- Toda segunda: 3 linhas no WhatsApp com contatos, tempo de resposta e consultas marcadas.
+- Dias 30, 60 e 90: relatório e conversa. No dia 90, a revisão e o próximo tratamento.
 
 ## Para quem
 
-Clínicas e consultórios particulares com tratamento de valor médio a alto e paciente que volta: dermatologia, cirurgia plástica, estética, odontologia e oftalmologia. Atendimento remoto, no Brasil todo.
+Clínicas e consultórios particulares de 1 a 5 profissionais (dermatologia, cirurgia plástica, estética, odontologia e oftalmologia) que podem investir em anúncio todo mês. Atendimento remoto, no Brasil todo.
 
 ## Páginas
 
-- [Início](https://www.valadares.co/): o que a assessoria faz, os pacotes e as provas.
-- [Astro](https://www.valadares.co/astro): o sistema da recepção.
+- [Início](https://www.valadares.co/): os três pilares, os produtos, os 90 dias, o Plantão 24h e as provas.
+- [Astro](https://www.valadares.co/astro): o sistema da recepção, com o Plantão 24h.
 - [Raio-X da Captação](https://www.valadares.co/form/): pedido do Raio-X, grátis.
+- [Política de Privacidade](https://www.valadares.co/privacidade/)
+- [Termos de Uso](https://www.valadares.co/termos/)
 
 ## Contato
 
