@@ -21,6 +21,19 @@
     reveals.forEach(function (el) { el.classList.add("is-in"); });
   }
 
+  // Atalho do menu: a seção de destino já aparece pronta, sem a entrada em sequência
+  // (senão o conteúdo surge piscando quando a rolagem chega lá).
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    var target = a && a.getAttribute("href").length > 1 && document.querySelector(a.getAttribute("href"));
+    if (!target) return;
+    target.querySelectorAll(".reveal:not(.is-in)").forEach(function (el) {
+      el.style.transition = "none";
+      el.classList.add("is-in");
+      if (io) io.unobserve(el);
+    });
+  });
+
   // Barra flutuante -----------------------------------------------------
   var bar = document.getElementById("floatbar");
   var barLinks = bar.querySelectorAll("a");

@@ -21,6 +21,19 @@
     reveals.forEach(function (el) { el.classList.add("is-in"); });
   }
 
+  // Atalho do menu: a seção de destino já aparece pronta, sem a entrada em sequência
+  // (senão o conteúdo surge piscando quando a rolagem chega lá).
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    var target = a && a.getAttribute("href").length > 1 && document.querySelector(a.getAttribute("href"));
+    if (!target) return;
+    target.querySelectorAll(".reveal:not(.is-in)").forEach(function (el) {
+      el.style.transition = "none";
+      el.classList.add("is-in");
+      if (io) io.unobserve(el);
+    });
+  });
+
   // Funil: linhas que ligam as etapas ----------------------------------
   var funnel = document.getElementById("funnel");
   var fsvg = document.getElementById("funnel-lines");
@@ -139,147 +152,6 @@
       burger.setAttribute("aria-expanded", "false");
     }
   });
-
-  // História da Ana ------------------------------------------------------
-  var STEPS = [
-    { t: "O anúncio", d: "A Ana procura há meses um tratamento para manchas. Um anúncio da sua clínica aparece no Instagram falando exatamente disso.", img: "paciente-celular-1000.webp", l: "Anúncio" },
-    { t: "A página", d: "Ela clica e cai numa página só sobre esse tratamento. Deixa o WhatsApp, e o contato chega na hora no Astro, já dizendo de qual anúncio veio.", img: "mao-celular-1000.webp", l: "Página" },
-    { t: "A resposta", d: "A Ana chama às 23h. O Plantão 24h responde na hora, tira as dúvidas e marca a avaliação. De manhã, a recepção já tem o resumo da conversa.", img: "recepcao-1000.webp", l: "Plantão 24h" },
-    { t: "A consulta", d: "A Ana vem, faz a avaliação e fecha o tratamento. Fica registrado de onde ela veio, e o Meta aprende a procurar pacientes parecidas.", img: "clinica-branca-1000.webp", l: "Consulta" },
-    { t: "O retorno", d: "Meses depois, o Astro lembra a recepção de chamar a Ana para a revisão, e ela volta. No relatório do mês, você vê quantos contatos viraram consulta.", img: "paciente-sorriso-1000.webp", l: "Retorno" }
-  ];
-
-  var stepsEl = document.querySelector(".steps");
-  var jText = document.querySelector(".journey__text");
-  var jn = document.getElementById("jn");
-  var jt = document.getElementById("jt");
-  var jd = document.getElementById("jd");
-  var jimg = document.getElementById("jimg");
-  var jlabel = document.getElementById("jlabel");
-  var cur = 0;
-  var buttons = [];
-  var lines = [];
-
-  // Pré-carrega as fotos da jornada só depois da página pronta, para não disputar banda com o hero.
-  function preloadJourney() { STEPS.forEach(function (s) { var i = new Image(); i.src = "assets/img/" + s.img; }); }
-  if (document.readyState === "complete") preloadJourney();
-  else window.addEventListener("load", preloadJourney);
-
-  STEPS.forEach(function (s, i) {
-    if (i > 0) {
-      // A linha entre duas etapas é a barra de progresso até a próxima.
-      var line = document.createElement("span");
-      line.className = "step__line";
-      line.appendChild(document.createElement("i"));
-      stepsEl.appendChild(line);
-      lines.push(line);
-    }
-    var b = document.createElement("button");
-    b.className = "step";
-    b.type = "button";
-    b.setAttribute("role", "tab");
-    b.setAttribute("aria-label", "Etapa " + (i + 1) + ": " + s.t);
-    b.addEventListener("click", function () { go(i); });
-    stepsEl.appendChild(b);
-    buttons.push(b);
-  });
-
-  function pad(n) { return (n < 10 ? "0" : "") + n; }
-
-  function paint() {
-    buttons.forEach(function (b, i) {
-      b.classList.toggle("is-active", i === cur);
-      b.classList.toggle("is-done", i < cur);
-      b.setAttribute("aria-selected", i === cur ? "true" : "false");
-      b.textContent = i === cur ? pad(i + 1) : "";
-    });
-    lines.forEach(function (l, i) {
-      l.classList.toggle("is-done", i < cur);
-      l.firstChild.style.transform = i < cur ? "scaleX(1)" : "scaleX(0)";
-    });
-  }
-
-  // Troca de foto com rolagem lateral: a nova foto só entra depois de decodificada,
-  // deslizando por cima da anterior, que sai para o lado oposto e é removida no fim.
-  var jMedia = document.querySelector(".journey__media");
-  var slideId = 0;
-  function slideTo(src, dir) {
-    var id = ++slideId;
-    var next = new Image();
-    next.alt = "";
-    next.src = src;
-    var ready = new Promise(function (res) {
-      if (next.decode) next.decode().then(res, res);
-      else if (next.complete) res();
-      else next.onload = next.onerror = res;
-      setTimeout(res, 250); // nunca segura a troca se a decodificação demorar
-    });
-    ready.then(function () {
-      if (id !== slideId) return;
-      var old = jimg;
-      jimg = next;
-      jMedia.insertBefore(next, jlabel);
-      if (reduce || !next.animate) { old.remove(); return; }
-      var opts = { duration: 750, easing: "cubic-bezier(.65, 0, .35, 1)", fill: "forwards" };
-      var anim = next.animate({ transform: ["translateX(" + dir * 100 + "%)", "translateX(0)"] }, opts);
-      old.animate({ transform: ["translateX(0)", "translateX(" + -dir * 100 + "%)"] }, opts);
-      setTimeout(function () { anim.cancel(); old.remove(); }, 780);
-    });
-  }
-
-  function go(i, dir) {
-    i = (i + STEPS.length) % STEPS.length;
-    if (i === cur) return;
-    dir = dir || (i > cur ? 1 : -1);
-    cur = i;
-    elapsed = 0;
-    var s = STEPS[i];
-    paint();
-    slideTo("assets/img/" + s.img, dir);
-    jText.classList.add("is-swap");
-    setTimeout(function () {
-      jn.textContent = pad(i + 1) + " / " + pad(STEPS.length);
-      jt.textContent = s.t;
-      jd.textContent = s.d;
-      jlabel.textContent = s.l;
-      jText.classList.remove("is-swap");
-    }, reduce ? 0 : 320);
-  }
-
-  document.getElementById("jprev").addEventListener("click", function () { go(cur - 1, -1); });
-  document.getElementById("jnext").addEventListener("click", function () { go(cur + 1, 1); });
-
-  // Avanço automático: 9 s por etapa, com a linha enchendo até a próxima.
-  // Pausa fora da tela, com a aba escondida ou com o mouse sobre o conteúdo.
-  var SLIDE_MS = 9000;
-  var elapsed = 0;
-  var lastT = null;
-  var journeyVisible = false;
-  var hovering = false;
-  var journeyBody = document.querySelector(".journey__body");
-  journeyBody.addEventListener("mouseenter", function () { hovering = true; });
-  journeyBody.addEventListener("mouseleave", function () { hovering = false; });
-
-  function tick(t) {
-    if (lastT !== null && journeyVisible && !hovering && !document.hidden) elapsed += t - lastT;
-    lastT = t;
-    var p = Math.min(elapsed / SLIDE_MS, 1);
-    if (lines[cur]) lines[cur].firstChild.style.transform = "scaleX(" + p + ")";
-    if (p >= 1) go(cur + 1, 1);
-    requestAnimationFrame(tick);
-  }
-  if (!reduce) {
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver(function (entries) {
-        journeyVisible = entries[0].isIntersecting;
-      }, { threshold: 0.4 }).observe(document.getElementById("jornada"));
-    } else {
-      journeyVisible = true;
-    }
-    requestAnimationFrame(tick);
-  }
-  jn.textContent = "01 / " + pad(STEPS.length);
-  paint();
 
   // FAQ: abre e fecha com animação, um de cada vez -----------------------
   var qas = [].slice.call(document.querySelectorAll(".qa"));
