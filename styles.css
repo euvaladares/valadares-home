@@ -1233,6 +1233,11 @@ kbd {
 .pkg--main p { color: rgba(255, 255, 255, .72); }
 .pkg--main .pkg__list svg { background: rgba(218, 234, 210, .16); color: var(--menta); }
 .pkg--main .deco { position: absolute; width: 320px; right: -120px; top: -120px; bottom: auto; opacity: .06; }
+.pkg__bonus { margin: -8px 0 28px; padding: 16px 18px; border-radius: var(--r-s); border: 1px dashed rgba(218, 234, 210, .35); background: rgba(218, 234, 210, .06); }
+.pkg__bonus-tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--verde); background: var(--menta); border-radius: 999px; padding: 4px 10px; margin-bottom: 12px; }
+.pkg__bonus ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pkg__bonus li { display: flex; gap: 10px; align-items: center; font-size: 15px; }
+.pkg__bonus svg { flex: none; width: 22px; height: 22px; padding: 4px; border-radius: 50%; background: rgba(218, 234, 210, .16); color: var(--menta); }
 .pkg__link { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; color: var(--menta); }
 .pkg__link svg { transition: transform .3s var(--ease); }
 .pkg__link:hover svg { transform: translateX(3px); }

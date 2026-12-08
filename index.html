@@ -61,10 +61,10 @@
       },
       "serviceType": [
         "Raio-X da Captação (diagnóstico gratuito)",
-        "Sistema de Domínio (programa de 90 dias por tratamento: anúncio, página, Astro, Plantão 24h, roteiro, treinamento e relatório)",
+        "Sistema de Domínio (programa de 90 dias por tratamento: anúncio, página, Astro, Plantão 24h, agenda, treinamento e relatório, com bônus de implantação do Plantão 24h e perfil no Google revisado)",
         "Plantão 24h (atendimento no WhatsApp 24 horas, 7 dias)"
       ],
-      "description": "Aparecer primeiro, responder primeiro e agendar primeiro: anúncio no Meta e no Google e uma página do tratamento, resposta na hora com o Astro e o Plantão 24h, e relatório de quantos contatos viraram consulta. Uma clínica por tratamento em cada região."
+      "description": "Aparecer primeiro, responder primeiro e agendar primeiro: anúncio no Meta e no Google e uma página do tratamento, resposta em menos de 1 minuto com o Plantão 24h e o Astro, e relatório de quantos contatos viraram consulta."
     },
     {
       "@type": "FAQPage",
@@ -91,14 +91,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Verba espalhada em tudo não faz nada crescer. Com anúncio, página e atendimento concentrados no tratamento que você escolher, sua clínica vira a referência nele na região. Depois, a gente conquista o próximo, sem perder o que já foi conquistado. É o método das melhores agências de saúde dos EUA e do Reino Unido, agora no Brasil."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "E se a clínica vizinha contratar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No mesmo tratamento, não contrata. A gente trabalha com uma clínica por tratamento em cada região, e confere se a vaga do seu está livre antes de fechar."
           }
         },
         {
@@ -214,7 +206,7 @@
   <!-- A fonte carrega sem travar a página: o texto aparece na hora e troca quando ela chega. -->
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt=""
@@ -337,21 +329,21 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
         <span class="pillar__n">01</span>
         <span class="pillar__ico pillar__ico--aurora"><svg><use href="#i-mega"/></svg></span>
         <h3>Aparecer primeiro</h3>
-        <p>Quem procura o tratamento na sua região encontra a sua clínica antes das outras. Anúncio no Meta e no Google e uma página só desse tratamento.</p>
+        <p>Quem procura o tratamento na sua região encontra sua clínica primeiro. Anúncio no Meta e no Google e uma página do tratamento.</p>
         <span class="pillar__see"><b>Você vê</b>de onde veio cada contato</span>
       </li>
       <li class="pillar reveal">
         <span class="pillar__n">02</span>
         <span class="pillar__ico pillar__ico--mint"><svg><use href="#i-chat"/></svg></span>
         <h3>Responder primeiro</h3>
-        <p>Quem chama recebe resposta na hora, de dia, de noite ou no domingo. O Astro na recepção e o Plantão 24h no WhatsApp.</p>
+        <p>Quem chama recebe resposta em menos de 1 minuto, de dia, de noite ou no domingo. Plantão 24h no WhatsApp e Astro na recepção.</p>
         <span class="pillar__see"><b>Você vê</b>o tempo de resposta</span>
       </li>
       <li class="pillar reveal">
         <span class="pillar__n">03</span>
         <span class="pillar__ico pillar__ico--sage"><svg><use href="#i-cal"/></svg></span>
         <h3>Agendar primeiro</h3>
-        <p>A conversa vira consulta marcada. Roteiro de atendimento do tratamento, equipe treinada e relatório.</p>
+        <p>Quem conversa sai com a consulta marcada. Agenda, treinamento da equipe e relatório.</p>
         <span class="pillar__see"><b>Você vê</b>quantos viraram consulta e quanto custou cada uma</span>
       </li>
     </ol>
@@ -535,8 +527,14 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
           <li><svg><use href="#i-check"/></svg>Aparecer: anúncio no Meta e no Google e uma página só do tratamento</li>
           <li><svg><use href="#i-check"/></svg>Responder: o Astro na recepção e o Plantão 24h</li>
           <li><svg><use href="#i-check"/></svg>Agendar: roteiro, equipe treinada e relatório de quantos viraram consulta</li>
-          <li><svg><use href="#i-check"/></svg>Uma clínica por tratamento em cada região</li>
         </ul>
+        <div class="pkg__bonus">
+          <span class="pkg__bonus-tag">Bônus</span>
+          <ul>
+            <li><svg><use href="#i-plus"/></svg>Implantação do Plantão 24h</li>
+            <li><svg><use href="#i-plus"/></svg>Perfil no Google revisado</li>
+          </ul>
+        </div>
         <a href="#agenda" class="pkg__link">Ver os 90 dias <svg><use href="#i-arrow"/></svg></a>
       </article>
       <article class="pkg reveal">
@@ -544,7 +542,7 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
         <h3>Plantão 24h</h3>
         <p>Atendimento no WhatsApp 24 horas, 7 dias, no tom da sua recepção. Sem mexer na sua agência.</p>
         <ul class="pkg__list">
-          <li><svg><use href="#i-check"/></svg>Responde na hora, à noite, no sábado e no feriado</li>
+          <li><svg><use href="#i-check"/></svg>Responde em menos de 1 minuto, à noite, no sábado e no feriado</li>
           <li><svg><use href="#i-check"/></svg>Tira dúvida, marca e confirma a consulta</li>
           <li><svg><use href="#i-check"/></svg>Passa para a equipe com o resumo pronto</li>
         </ul>
@@ -621,7 +619,7 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
     <div class="sec-head reveal">
       <span class="tag-outline">Plantão 24h</span>
       <h2 class="h2">Sua clínica responde<br>a qualquer hora</h2>
-      <p class="muted">Atendimento no WhatsApp 24 horas, 7 dias. Recebe, tira dúvida, marca a consulta e passa para a equipe o que precisa de gente.</p>
+      <p class="muted">Responde em menos de 1 minuto, a qualquer hora, 24 horas por dia, 7 dias por semana. Recebe, tira dúvida, marca a consulta e passa para a equipe o que precisa de gente.</p>
     </div>
     <div class="shift">
       <div class="chat reveal" aria-label="Exemplo de conversa do Plantão 24h">
@@ -696,10 +694,6 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
         <details class="qa reveal">
           <summary>Por que focar num tratamento?</summary>
           <p>Verba espalhada em tudo não faz nada crescer. Com anúncio, página e atendimento concentrados no tratamento que você escolher, sua clínica vira a referência nele na região. Depois, a gente conquista o próximo, sem perder o que já foi conquistado. É o método das melhores agências de saúde dos EUA e do Reino Unido, agora no Brasil.</p>
-        </details>
-        <details class="qa reveal">
-          <summary>E se a clínica vizinha contratar?</summary>
-          <p>No mesmo tratamento, não contrata. A gente trabalha com uma clínica por tratamento em cada região, e confere se a vaga do seu está livre antes de fechar.</p>
         </details>
         <details class="qa reveal">
           <summary>Já tenho agência. Preciso trocar?</summary>
