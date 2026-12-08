@@ -1,4 +1,5 @@
-/* Movimento da Home com GSAP + ScrollTrigger.
+/* Movimento da Home e do /astro com GSAP + ScrollTrigger.
+   Cada bloco só roda se a página tiver aquele elemento.
    O GSAP só baixa depois que a página abre (não disputa banda com o topo).
    Tudo aqui é melhoria: sem o GSAP, a página continua completa e legível. */
 (function () {
@@ -38,6 +39,12 @@
       node.parentNode.replaceChild(frag, node);
     });
     return words;
+  }
+
+  // O GSAP assume a entrada destes elementos: tira a transição do .reveal para não brigarem.
+  function takeOver(els) {
+    els.forEach(function (el) { el.style.transition = "none"; el.classList.add("is-in"); });
+    return els;
   }
 
   function init() {
@@ -108,6 +115,32 @@
         tl.to(done, { autoAlpha: 1, y: 0, ease: "back.out(1.6)" }, "+=0.3");
         ScrollTrigger.create({ trigger: chat, start: "top 70%", once: true, onEnter: function () { tl.play(); } });
       }
+
+      // /astro, dores: os quatro cartões entram em sequência e o ícone de cada um aparece em seguida.
+      gsap.utils.toArray(".pains").forEach(function (wrap) {
+        var cards = takeOver(gsap.utils.toArray(".pain", wrap));
+        gsap.timeline({ scrollTrigger: { trigger: wrap, start: "top 78%", once: true } })
+          .from(cards, { autoAlpha: 0, y: 40, duration: 0.7, ease: "power3.out", stagger: 0.12 })
+          .from(wrap.querySelectorAll(".pain__ico"), { scale: 0, rotation: -20, duration: 0.5, ease: "back.out(2)", stagger: 0.12 }, 0.25);
+      });
+
+      // /astro, como funciona: as etapas entram da esquerda para a direita, na ordem do processo.
+      gsap.utils.toArray(".flow").forEach(function (list) {
+        var steps = takeOver(gsap.utils.toArray("li", list));
+        gsap.from(steps, {
+          autoAlpha: 0, x: -28, duration: 0.7, ease: "power3.out", stagger: 0.15,
+          scrollTrigger: { trigger: list, start: "top 80%", once: true }
+        });
+      });
+
+      // /astro, telas do sistema: a janela cresce de leve enquanto entra na tela.
+      gsap.utils.toArray(".ai .browser, .agenda__media .browser").forEach(function (win) {
+        takeOver([win]);
+        gsap.fromTo(win, { scale: 0.92, autoAlpha: 0.4 }, {
+          scale: 1, autoAlpha: 1, ease: "none",
+          scrollTrigger: { trigger: win, start: "top 95%", end: "top 45%", scrub: 0.6 }
+        });
+      });
 
       // Barra flutuante: some ao rolar para baixo e volta ao rolar para cima.
       var bar = document.getElementById("floatbar");

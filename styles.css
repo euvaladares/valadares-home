@@ -1286,7 +1286,7 @@ kbd {
 
 /* Movimento (GSAP) --------------------------------------------------- */
 /* Destaque do título do topo: o marca-texto passa por cima da palavra (só CSS, sem esperar o GSAP). */
-.hero__title mark { background: linear-gradient(var(--menta), var(--menta)) no-repeat 0 0 / 100% 100%; animation: markIn 1s .35s cubic-bezier(.65, 0, .35, 1) both; }
+.hero__title mark, .ahero__title mark { background: linear-gradient(var(--menta), var(--menta)) no-repeat 0 0 / 100% 100%; animation: markIn 1s .35s cubic-bezier(.65, 0, .35, 1) both; }
 @keyframes markIn { from { background-size: 0% 100%; } }
 .sw { display: inline-block; }
 /* Barra flutuante some ao rolar para baixo */
@@ -1304,7 +1304,7 @@ kbd {
 .chat.is-typing .chat__idle { display: none; }
 .chat.is-typing .chat__typing { display: inline; }
 @media (prefers-reduced-motion: reduce) {
-  .hero__title mark { animation: none; }
+  .hero__title mark, .ahero__title mark { animation: none; }
 }
 
 /* Páginas legais ------------------------------------------------------ */
