@@ -158,7 +158,7 @@
   <!-- A fonte carrega sem travar a página: o texto aparece na hora e troca quando ela chega. -->
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="styles.css?v=27">
+  <link rel="stylesheet" href="styles.css?v=28">
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt=""
@@ -365,7 +365,8 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
   </section>
 
   <!-- RAIO-X (bloco cinza) -------------------------------------------- -->
-  <section class="section" id="raio-x">
+  <!-- Oculta por enquanto: para voltar, tire o atributo hidden. -->
+  <section class="section" id="raio-x" hidden>
     <div class="soft reveal">
       <div class="soft__copy">
         <span class="tag-outline">Raio-X da Captação · grátis</span>
@@ -397,8 +398,8 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
   <!-- PACOTES --------------------------------------------------------- -->
   <section class="section" id="pacotes">
     <div class="head-row reveal">
-      <h2 class="h2">Dois jeitos de<br>trabalhar com a gente</h2>
-      <p class="muted">Os dois começam pelo Raio-X, grátis.<br>O valor vem numa proposta fechada, depois dele.</p>
+      <h2 class="h2">Tráfego é apenas<br>o começo</h2>
+      <p class="muted">Os dois pacotes começam pelo Raio-X, grátis.<br>O valor vem numa proposta fechada, depois dele.</p>
     </div>
     <div class="pkgs pkgs--2">
       <article class="pkg pkg--main reveal">
@@ -520,7 +521,7 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
           <li><svg><use href="#i-check"/></svg>Lembrete de retorno, de orçamento e de revisão</li>
           <li><svg><use href="#i-check"/></svg>Ligado ao Plantão 24h: a conversa da noite chega com o resumo pronto</li>
         </ul>
-        <a href="astro/" class="btn btn--mint">Conhecer o Astro <svg><use href="#i-arrow"/></svg></a>
+        <a href="form/" class="btn btn--mint">Quero meu Raio-X grátis <svg><use href="#i-arrow"/></svg></a>
       </div>
       <div class="astro-cta__media">
         <div class="mock">
@@ -535,7 +536,8 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
   </section>
 
   <!-- PROVAS ---------------------------------------------------------- -->
-  <section class="section" id="provas">
+  <!-- Oculta por enquanto: para voltar, tire o atributo hidden (e o do link "Provas" no rodapé). -->
+  <section class="section" id="provas" hidden>
     <h2 class="statement statement--left reveal">
       <span class="dim">O que conta é</span> <span class="nw">consulta <span class="pill pill--mint"><svg><use href="#i-heart"/></svg></span></span><span class="dim">, não clique.</span>
     </h2>
@@ -617,7 +619,7 @@ src="https://www.facebook.com/tr?id=1157603070025919&ev=PageView&noscript=1"
       <div>
         <h3>Recursos</h3>
         <a href="form/">Raio-X da Captação</a>
-        <a href="#provas">Provas</a>
+        <a href="#provas" hidden>Provas</a>
         <a href="#faq">Dúvidas</a>
         <a href="privacidade/">Privacidade</a>
         <a href="termos/">Termos de uso</a>
